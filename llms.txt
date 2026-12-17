@@ -1,0 +1,19 @@
+# fieldservice-password-reset-password-reset-fieldservice-pyth
+
+> A typed Python field-service password reset workflow with work-order context.
+
+## What this repository proves
+
+User outcome: A focused reset workflow with typed work-order context and deterministic tests.
+Use case: field-service auth
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `auth.password.reset_request`
+
+Infrai capabilities used: auth.password.reset_request, email.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_reset_flow.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
